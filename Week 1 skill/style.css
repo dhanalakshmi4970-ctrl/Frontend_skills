@@ -1,0 +1,13 @@
+body{
+    text-align: center;
+    background-color: lavender;
+}
+.profilephoto {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.label{
+    font-weight: bold;
+}
