@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Student Login</title>
+        <style>
+            body{
+                background-color: lightblue;
+                text-align: center;
+            }
+            .login-box{
+                background-color: aliceblue;
+                width: 300px;
+                padding: 50px;
+                border-radius: 10px;
+                margin:100px auto;
+            }
+            input {
+            width: 90%;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        #message {
+            font-weight: bold;
+        }
+
+
+        </style>
+    </head>
+    <body>
+        <div class="login-box">
+            <h2>Student Login</h2>
+            <form onsubmit="return validateLogin()">
+                <input type="text" id="username" 
+                placeholder="Enter username">
+                <br>
+                <input type="password" id="password"
+                placeholder="Enter password"> 
+                <br> 
+                <button type="submit">Login</button>
+                </form>
+                <p id="message"></p>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
